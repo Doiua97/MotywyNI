@@ -1,0 +1,10 @@
+Witcher NI 0.1.1 — 02.12.2026
+
+- Osadzono wskaźnik życia, doświadczenie, wyczerpanie i osiem skrótów w jednej obudowie dolnego HUD-u z zaakceptowanego projektu.
+- Poprawiono oprawę górnej belki, czatu i rynsztunku, w tym ikony statystyk, puste pola ekwipunku i stany PvP.
+- Ujednolicono ramy, tytuły, stopki, formularze i wnętrza okien. Krycie używa natywnej warstwy tła.
+- Poprawiono rozłożenie ofert, podglądów i przycisków Handlu na polach klienta. Usunięto tło wystające poza ramę.
+- Zmieniono oprawę poczty, liczników i suwaków. Znacznik nowej wiadomości ma osobne miejsce obok danych nadawcy.
+- Poprawiono klikalność pól umiejętności w walce i na wąskim HUD-zie.
+- Dodano wspólną oprawę dla Darrefulla, Lootloga, Yuuki Pack, Maddonz oraz Gargonem.
+- Ujednolicono oprawę startu gry i przejścia między mapami.
