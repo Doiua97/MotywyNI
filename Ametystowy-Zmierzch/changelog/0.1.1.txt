@@ -1,0 +1,6 @@
+Ametystowy Zmierzch 0.1.1 — dolna belka i widżety
+
+- Dopasowano ramki i położenie widżetów na obu rzędach dolnej belki. Puste pola edytora mają tę samą oprawę i rozmiar co przypięte widżety.
+- Dodano fioletowe podłoże dodatkowego rzędu po obu stronach. Klient ustala widoczną szerokość każdej strony w grze i w edytorze.
+- Zmniejszono dolny HUD i odsunięto fale od widżetów. W wąskim widoku oprawa zostawia dostęp do wewnętrznych pól, a dolne przejścia na mapie pozostają dostępne.
+- Przywrócono ikony złota i Smoczych Łusek w górnym HUD-zie. Obie grafiki pochodzą z domeny aktualnego świata.
