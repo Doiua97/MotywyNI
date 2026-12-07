@@ -1,0 +1,8 @@
+Wiedźmin UI 0.5.90
+
+- Ulepszara wykonuje kolejne partie materiałów dla tego samego przedmiotu w jednej sesji rzemiosła. Zaznaczone rzadkości nadal tworzą jedną pulę, a wielkość partii wyznacza limit klienta.
+- Dopasowano okna Graczy na mapie, Przedmiotów na mapie i Sortownika. Listę Graczy można wyszukiwać po nicku lub klanie, sortować oraz grupować według profesji.
+- Ujednolicono oprawę Minutnika i Zegara. Minutnik grupuje wpisy według kont, wyróżnia zastępstwa i pozwala wybrać odliczanie do początku lub końca okna odrodzenia.
+- Dodano wyszukiwanie przedmiotów we wszystkich torbach i podział stosu z menu przedmiotu. Uporządkowano dymek przedmiotu i zestawienie kosztów kolejnych stopni ulepszenia.
+- Automatyczny dobór zestawu ma osobne reguły dla kolosów i tytanów. Dodano widżet Berserka oraz kopiowanie wybranych ustawień na postacie tego samego konta.
+- Rozszerzono widok Grupy o dostępne informacje o członkach. Szybka odpowiedź wpisuje tekst do pola czatu i zostawia wysłanie graczowi.
