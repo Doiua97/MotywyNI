@@ -1,0 +1,6 @@
+Ametystowy Zmierzch 0.1.0 — pierwszy etap oprawy Margonem NI
+
+Dodano górny HUD i dolną belkę z identyczną szerokością obu fal.
+Dopasowano ikony przedmiotów do środka istniejących pól skrótów.
+Zachowano wartości klienta w odczytach HP, EXP, wyczerpania, ms i kolorach kropki mapy.
+Dodano fioletową oprawę czatu, widżetów i panelu wyposażenia oraz krój Source Sans 3.
