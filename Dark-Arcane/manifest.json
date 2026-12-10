@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "0.3.1",
+  "version": "0.3.2",
   "css": {
     "path": "css/dark-arcane.css",
-    "bytes": 22917,
-    "sha256": "0517c097071dc572a0b8fe9a8a5a1bc20bf50dd9f2fbf57cbe80ea09d30cd7d1"
+    "bytes": 31281,
+    "sha256": "a8cd1285a09e7f2531424abbd28c8feb1dfa2248b7d39592f3b09ff8b8dee060"
   },
   "assets": [
     {
@@ -120,11 +120,60 @@
       "sha256": "27c20ac52bb6452dab1e8d6565203179763b6431fc7dd8dc6d63b4613edef55c"
     },
     {
+      "path": "assets/plakieta-okna.webp",
+      "width": 1992,
+      "height": 264,
+      "bytes": 567078,
+      "sha256": "d7e45a199df4c731192c73ad19b635e0ed65dd30ef79b9932c6fd9f4da613f5c"
+    },
+    {
+      "path": "assets/przycisk-akceptuj.webp",
+      "width": 722,
+      "height": 227,
+      "bytes": 168188,
+      "sha256": "2a439192f7e1d62dbdc90aa17865b9348d184e33779cab2505922612898a6c74"
+    },
+    {
+      "path": "assets/przycisk-akcja.webp",
+      "width": 722,
+      "height": 227,
+      "bytes": 167404,
+      "sha256": "74a97f924c9724ab3b41fe7baa69be67cf7c437c881c1b4888f4d6f032379ee4"
+    },
+    {
+      "path": "assets/przycisk-anuluj.webp",
+      "width": 722,
+      "height": 228,
+      "bytes": 172298,
+      "sha256": "71ee2b8b1942859aafa7d3250c769245b158c38b483016475e1e104b3ff902c3"
+    },
+    {
+      "path": "assets/przycisk-ikona.webp",
+      "width": 248,
+      "height": 249,
+      "bytes": 71422,
+      "sha256": "746ebef1130ff050a07304e77db758e4de1bfce41126d26136d44eeb0a1fa574"
+    },
+    {
       "path": "assets/przycisk-rozwin.png",
       "width": 1015,
       "height": 320,
       "bytes": 603544,
       "sha256": "d656c151cbf2a464d540c8f185f0faa3e9c2853592f1213d448510a889acf735"
+    },
+    {
+      "path": "assets/przycisk-waluta.webp",
+      "width": 608,
+      "height": 228,
+      "bytes": 143112,
+      "sha256": "5f00940dc0c096e582cb3ac5a71f0300cf3bc6e3a208761b271310d36c4e4671"
+    },
+    {
+      "path": "assets/przycisk-wybor.webp",
+      "width": 722,
+      "height": 228,
+      "bytes": 176392,
+      "sha256": "c7937d8ab639b9ae1341b974ab11d12251244c43af113bbd3cbb37780bbabd0e"
     },
     {
       "path": "assets/przycisk-zwin.png",
@@ -139,6 +188,13 @@
       "height": 44,
       "bytes": 2108,
       "sha256": "b1c186a0564e057c1b6c1bcf5beeb016ad6d92a20367b83cb2302dd005fdd8a1"
+    },
+    {
+      "path": "assets/rama-okien.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 407446,
+      "sha256": "6d1437d8817451dcc235c515588be80ce6bd0495282644ce172acac165395cd0"
     },
     {
       "path": "assets/siatka.webp",
