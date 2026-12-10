@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "0.3.0",
+  "version": "0.3.1",
   "css": {
     "path": "css/dark-arcane.css",
-    "bytes": 23196,
-    "sha256": "42455f952fde453eae836f0a2e89538fc05713e99dcdee6046788e0c1a592c63"
+    "bytes": 22917,
+    "sha256": "0517c097071dc572a0b8fe9a8a5a1bc20bf50dd9f2fbf57cbe80ea09d30cd7d1"
   },
   "assets": [
     {
