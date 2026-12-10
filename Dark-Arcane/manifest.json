@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "version": "0.3.0",
+  "css": {
+    "path": "css/dark-arcane.css",
+    "bytes": 23196,
+    "sha256": "42455f952fde453eae836f0a2e89538fc05713e99dcdee6046788e0c1a592c63"
+  },
+  "assets": [
+    {
+      "path": "assets/belka-dolna.webp",
+      "width": 1192,
+      "height": 120,
+      "bytes": 86566,
+      "sha256": "8e8b6c9623d618fdb8d0bcd12fe60b02ed507ae5cded6421cb04610bfdcb880e"
+    },
+    {
+      "path": "assets/belka-gorna.webp",
+      "width": 1192,
+      "height": 120,
+      "bytes": 86734,
+      "sha256": "a5a9d5cb32ddab44f0910e7746f2bd46faace9b6d5ad75beb291acf0e39f6f4b"
+    },
+    {
+      "path": "assets/energia.png",
+      "width": 1472,
+      "height": 69,
+      "bytes": 234491,
+      "sha256": "9999d1d116bcc058c13e873038f69e5e693f208c28357a4e4c5c2c0c545deaec"
+    },
+    {
+      "path": "assets/hud-dolny.png",
+      "width": 2136,
+      "height": 225,
+      "bytes": 933742,
+      "sha256": "5061426aab14ef296bd180a315a81822781dada6fe19ddfc4f1a61388db74b59"
+    },
+    {
+      "path": "assets/hud-gorny.png",
+      "width": 2013,
+      "height": 217,
+      "bytes": 681468,
+      "sha256": "17deb22e4b4f5a9d349a506b075ef5a62e374ccf2632fbfc355109bfd57bfb21"
+    },
+    {
+      "path": "assets/krawedz.webp",
+      "width": 10,
+      "height": 114,
+      "bytes": 1014,
+      "sha256": "24d0910e0e3523a179c3bb1dcdcfc5af648107e7c0a677ff62c1f5a03ba2fb17"
+    },
+    {
+      "path": "assets/krew-klatki.png",
+      "width": 1644,
+      "height": 440,
+      "bytes": 1092611,
+      "sha256": "685e4d6e9a8ad2421c8186a41359aae215a9deb7efc1b61240738fd75b39f572"
+    },
+    {
+      "path": "assets/mana.png",
+      "width": 1472,
+      "height": 69,
+      "bytes": 220672,
+      "sha256": "ccb1ebfe8c7998101c903677b660c37b4fb084b27210561bc537029ac95cb969"
+    },
+    {
+      "path": "assets/mapa-green.png",
+      "width": 454,
+      "height": 457,
+      "bytes": 399704,
+      "sha256": "bf3fe1f317c25ace140e3005564881c8f2aab4b715492dfae8220aa0dbc70251"
+    },
+    {
+      "path": "assets/mapa-orange.png",
+      "width": 454,
+      "height": 457,
+      "bytes": 425713,
+      "sha256": "f62aff7cc85ba04800712756ab9a0dc12f06a2cefc1b95d426470ad2155074a6"
+    },
+    {
+      "path": "assets/mapa-red.png",
+      "width": 454,
+      "height": 457,
+      "bytes": 389822,
+      "sha256": "8c042a43212a5e2ba5b96f7beb61aba1d65625e4d53d7d61cd4e0bde8b6f9357"
+    },
+    {
+      "path": "assets/mapa-yellow.png",
+      "width": 454,
+      "height": 457,
+      "bytes": 424124,
+      "sha256": "8a6375dfeca9ca5592ae16bf024d5b2a592b058b214f01240b77a87d40214e81"
+    },
+    {
+      "path": "assets/maska-hp.png",
+      "width": 125,
+      "height": 125,
+      "bytes": 1329,
+      "sha256": "bd772f2f76cecc2b25054c4d12749c976e42379f657db452922851477ffbe9fa"
+    },
+    {
+      "path": "assets/ms-stany.png",
+      "width": 432,
+      "height": 200,
+      "bytes": 20437,
+      "sha256": "3789dede0a96fdb01be9a2c170d2d3382bb5dedf6de9c52ac3bd68093ef43a97"
+    },
+    {
+      "path": "assets/oprawa-zakladek.webp",
+      "width": 115,
+      "height": 40,
+      "bytes": 4510,
+      "sha256": "042d90db2664a7fb1ba181ef2b4091383b8256814c3c663cb25f5154f67c1ee3"
+    },
+    {
+      "path": "assets/panel.webp",
+      "width": 256,
+      "height": 900,
+      "bytes": 180426,
+      "sha256": "27c20ac52bb6452dab1e8d6565203179763b6431fc7dd8dc6d63b4613edef55c"
+    },
+    {
+      "path": "assets/przycisk-rozwin.png",
+      "width": 1015,
+      "height": 320,
+      "bytes": 603544,
+      "sha256": "d656c151cbf2a464d540c8f185f0faa3e9c2853592f1213d448510a889acf735"
+    },
+    {
+      "path": "assets/przycisk-zwin.png",
+      "width": 1015,
+      "height": 320,
+      "bytes": 613122,
+      "sha256": "17042666b64e45ac0bfe07eb318e85fe115fca59c9459beb2014d1e03db8ac63"
+    },
+    {
+      "path": "assets/przycisk.webp",
+      "width": 44,
+      "height": 44,
+      "bytes": 2108,
+      "sha256": "b1c186a0564e057c1b6c1bcf5beeb016ad6d92a20367b83cb2302dd005fdd8a1"
+    },
+    {
+      "path": "assets/siatka.webp",
+      "width": 33,
+      "height": 33,
+      "bytes": 1104,
+      "sha256": "0ab9d1a3ec515da97b6e8219f5e5cb574b347f005335b764f7a8c334c2ed8f57"
+    },
+    {
+      "path": "assets/skrzydlo.webp",
+      "width": 874,
+      "height": 218,
+      "bytes": 94652,
+      "sha256": "240978cd8f1f430c004f2f3fcacc5f553b5fe9daf4cb878aa424ddffbe802d15"
+    },
+    {
+      "path": "assets/statystyki.png",
+      "width": 1069,
+      "height": 1272,
+      "bytes": 1964824,
+      "sha256": "e9d46a95e594f2a3bdd605e5c268c071b330d2d3f03e3407c3089d7c6fb4e050"
+    },
+    {
+      "path": "assets/tooltip-naglowek.webp",
+      "width": 192,
+      "height": 48,
+      "bytes": 8280,
+      "sha256": "e82c5417361667798550c0232c3b373a6c768cd40b4e79591cd8478cb471c9e7"
+    },
+    {
+      "path": "assets/tooltip.webp",
+      "width": 192,
+      "height": 96,
+      "bytes": 15080,
+      "sha256": "8b1d423d676260fcaad959fe8d1edadf4333c8198865dfe7606c0f274e470e0b"
+    },
+    {
+      "path": "assets/xp-aktywny.png",
+      "width": 1472,
+      "height": 69,
+      "bytes": 241424,
+      "sha256": "85855e620358afc4ace6cc04798cb86d70469cb930bdde5c0729e0fe97131461"
+    },
+    {
+      "path": "assets/xp-bez-wyczerpania.png",
+      "width": 1472,
+      "height": 69,
+      "bytes": 211240,
+      "sha256": "7ea61f38484fa846b3fbb15410ec33c305ba75eab93a67200068afc569e21337"
+    }
+  ]
+}
