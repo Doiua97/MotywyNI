@@ -1,8 +1,7 @@
 {
   "schema": 1,
-  "version": "0.3.2",
-  "assetRef": "ba6ab7af2be4c378f67358cf1aac0a258c36d1b7",
-  "build": "d9951722cfa431a0",
-  "manifestSHA256": "d9951722cfa431a07d0605865b7d5ac5fc69f6fb29da885dda6af1d51c84c1bc",
-  "cssSHA256": "a8cd1285a09e7f2531424abbd28c8feb1dfa2248b7d39592f3b09ff8b8dee060"
+  "version": "0.3.3",
+  "assetRef": "b9ce540bce206bb0c700b7ad92a6cda017ce5adc",
+  "build": "17aa00b8027fdad3",
+  "cssSHA256": "d58019fbf7888989265f46782c9ee47657e71a08e29131c7ea4c104cd7f07fa4"
 }
