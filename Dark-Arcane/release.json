@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "0.3.24",
-  "assetRef": "198624db38286df8f32473f15119e29aa8a6b96e",
-  "build": "98421e681382103e",
-  "cssSHA256": "5a58be2dcd1ad6c96d1b0b361dc2cc399a01b82be076c84fdbd4fcab8a7608d2",
+  "assetRef": "30279a148ee2ad56bfebefd37c5d453d82e38dd2",
+  "build": "c4c6dbd5d118e8a6",
+  "cssSHA256": "e6139067ecc9d41a3740a3ffdfb857686c1a3e22652fd4d7082920bb6ba5c722",
   "runtimeSHA256": "86557258e1841a8168ad3b92ab6179ac6e98bcef02a1dedc6eb47f8fceaf0ac9",
   "artwork": {
     "favicon": "assets/dark-arcane-icon.png",
