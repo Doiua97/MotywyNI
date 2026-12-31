@@ -1,1 +1,7 @@
-{"schema":1,"assetRef":"49208c24356009e083ca9ad2f29d762e125169ac","version":"1.2.11","build":"ced476873e9f8e75","cssSHA256":"bc13e54017ef368aefea51c746264cfd3156d904c720ade60c03abcf94baaec5"}
+{
+  "schema": 1,
+  "assetRef": "423dab5452f34d8b6ef4b5c1f13ff6da5ab22571",
+  "version": "1.2.12",
+  "build": "08faf829fbacd43b",
+  "cssSHA256": "16ece43a05d088494a512ec1cf853de3fcc4186289881b76431830c94a95529e"
+}
